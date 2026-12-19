@@ -1,1 +1,1 @@
-{"version":"0.00.01","versionCode":163,"code":163,"apkUrl":"https://laswalletapp2.github.io/las.apk?v=0001","url":"las.apk?v=0001","notes":"LAS Welcome New Wallet + Home v0.00.01"}
+{"version":"0.00.02","versionCode":164,"code":164,"apkUrl":"https://laswalletapp2.github.io/las.apk?v=0002","url":"las.apk?v=0002","notes":"LAS v0.00.02 transition fix: splash held until first page painted, stagger starts on show, double-buffer page swap no blank"}
