@@ -1,1 +1,1 @@
-{"version":"0.00.02","versionCode":164,"code":164,"apkUrl":"https://laswalletapp2.github.io/las.apk?v=0002","url":"las.apk?v=0002","notes":"LAS v0.00.02 transition fix: splash held until first page painted, stagger starts on show, double-buffer page swap no blank"}
+{"version":"0.00.03","versionCode":165,"code":165,"apkUrl":"https://laswalletapp2.github.io/las.apk?v=0003","url":"las.apk?v=0003","notes":"LAS v0.00.03 FIX flow pages, old native removed"}
